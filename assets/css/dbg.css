@@ -123,11 +123,11 @@ img{max-width:100%}
 .prose .footnotes{font-size:15px;color:var(--soft);border-top:2px dashed var(--line);margin-top:40px;padding-top:16px}
 
 /* code blocks (rouge) */
-.prose div.highlighter-rouge{border:var(--bd);background:var(--code);margin:24px 0;box-shadow:var(--sh);overflow:hidden}
+.prose div.highlighter-rouge{border:var(--bd);background:var(--code);margin:24px 0;box-shadow:var(--sh);overflow:visible}
 .prose .ph{display:flex;justify-content:space-between;align-items:center;background:var(--blue);color:var(--on2);font-family:var(--m);font-size:12px;padding:5px 12px;border-bottom:var(--bd);text-transform:uppercase}
 .prose .ph button{font:inherit;font-weight:700;background:var(--on2);color:var(--on);border:2px solid var(--line);padding:0 8px;cursor:pointer;text-transform:uppercase}
 .prose .ph button.ok{background:var(--y)}
-.prose pre{margin:0;overflow:auto;font-family:var(--m);font-size:13.5px;line-height:1.6;color:#d6d0c2;background:transparent}
+.prose pre{margin:0;overflow-x:auto;white-space:pre;word-break:normal;font-family:var(--m);font-size:13.5px;line-height:1.6;color:#d6d0c2;background:transparent}
 .prose pre code{font-family:inherit;background:none;border:0;color:inherit;padding:0;font-size:inherit}
 .prose .highlight>pre{padding:14px 0}
 .prose .rouge-table{border:0;box-shadow:none;margin:0;display:table;width:auto;font-size:inherit}
