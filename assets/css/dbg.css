@@ -139,7 +139,7 @@ img{max-width:100%}
 .highlight .k,.highlight .kd,.highlight .kn,.highlight .kp,.highlight .kr,.highlight .kv,.highlight .ow{color:#7ccaa4}
 .highlight .kt,.highlight .nc,.highlight .nn,.highlight .bp{color:#a3c495}
 .highlight .nf,.highlight .fm,.highlight .nb{color:#8fb4d9}
-.highlight .s,.highlight .s1,.highlight .s2,.highlight .sb,.highlight .sc,.highlight .sd,.highlight .sh,.highlight .sx,.highlight .dl{color:#d79aa9}
+.highlight .s,.highlight .s1,.highlight .s2,.highlight .sb,.highlight .sc,.highlight .sd,.highlight .sh,.highlight .sx,.highlight .dl{color:#d79aa9;display:inline}
 .highlight .se,.highlight .si,.highlight .sr,.highlight .ss{color:#e0b07a}
 .highlight .m,.highlight .mi,.highlight .mh,.highlight .mf,.highlight .mo,.highlight .il,.highlight .mb{color:#e0b07a}
 .highlight .cp,.highlight .cpf,.highlight .nd,.highlight .na{color:#b39ddb}
