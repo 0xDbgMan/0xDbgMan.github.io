@@ -199,6 +199,7 @@ compress_html:
   blanklines: false
   ignore:
     envs: [development]
+    tags: [pre, code]
 
 exclude:
   - "*.gem"
