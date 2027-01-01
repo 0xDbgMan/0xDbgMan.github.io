@@ -8,14 +8,13 @@ order: 4
 
 I'm a **Red Teamer** and **Low-Level Developer**.
 
-My Red Team Notes: [Notion - Red Team Notes](https://www.notion.so/Red-Team-Notes-26dabf92dc0f800ebb7ee35a93d2ea58)
-
 ## Certifications
 
 - **CETP** (Certified Evasion Techniques Professional)
 - **CRTL** (Certified Red Team Lead)
 - **Malware Development** (MalDev)
 - **CRTO** (Certified Red Team Operator)
+- **CWEE** (Advanced Web Penetration Testing)
 - **CPTS** (Certified Penetration Testing Specialist)
 - **CRTE** (Certified Red Team Expert)
 - **CWES** (Certified Web Exploitation Specialist)
@@ -24,12 +23,11 @@ My Red Team Notes: [Notion - Red Team Notes](https://www.notion.so/Red-Team-Note
 
 ## The Goal is Pwn2Own
 
-![Pwn2Own](/assets/img/pwn2own.avif)
+![Pwn2Own](/assets/img/pwn2own.jpg)
 
 ## Contact
 
 - X: [@0XDbgMan](https://x.com/0XDbgMan)
-- LinkedIn: [aboud-y](https://www.linkedin.com/in/aboud-y)
 - GitHub: [0xDbgMan](https://github.com/0xDbgMan)
 - Discord: **0xDbgman**
 - Telegram: **dbgman**
